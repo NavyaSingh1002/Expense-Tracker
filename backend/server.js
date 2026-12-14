@@ -16,7 +16,10 @@ app.disable('etag');
 
 //middleware
 app.use(cors({
-    origin: 'http://localhost:5173',
+    origin: [
+        'http://localhost:5173',
+        'https://expense-tracker-orpin-omega-20.vercel.app'
+    ],
     credentials: true
 }));
 
