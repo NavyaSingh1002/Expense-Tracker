@@ -1,6 +1,6 @@
 # Expense Tracker
 
-A full-stack personal finance management application built using the MERN stack. It helps users manage their income and expenses, monitor their financial activity, and visualize spending patterns through an interactive dashboard.
+A full-stack personal finance management application built using the MERN stack. It helps users manage income and expenses, monitor financial activity, and visualize spending patterns through an interactive dashboard.
 
 ## Features
 
@@ -71,24 +71,43 @@ cd backend
 npm install
 ```
 
-Create a `.env` file in the backend folder and add your MongoDB connection string and JWT secret.
+Create a `.env` file inside the backend folder and configure the MongoDB connection string and JWT secret using the environment variable names expected by the backend code.
+
+Start the backend:
+
+```bash
+npm run dev
+```
+
+Backend: `http://localhost:5000`
 
 ### 3. Set up the frontend
 
-Open another terminal:
+Open another terminal from the project root:
 
 ```bash
 cd frontend
 npm install
 ```
 
-### 4. Run the application
+Start the frontend:
 
-Start the backend and frontend using the development scripts configured in their respective `package.json` files.
+```bash
+npm run dev
+```
 
 Frontend: `http://localhost:5173`
 
-Backend: `http://localhost:5000`
+## Available Scripts
+
+**Backend**
+- `npm run dev` – Start the backend using Nodemon.
+
+**Frontend**
+- `npm run dev` – Start the Vite development server.
+- `npm run build` – Build the frontend for production.
+- `npm run lint` – Run Oxlint.
+- `npm run preview` – Preview the production build.
 
 ## Future Improvements
 
@@ -100,4 +119,5 @@ Backend: `http://localhost:5000`
 
 **Navya Singh**
 
-GitHub: [NavyaSingh1002](https://github.com/NavyaSingh1002)
+
+
