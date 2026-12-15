@@ -1,7 +1,8 @@
 import axios from 'axios';
 
-const API= axios.create({
-    baseURL: 'https://expense-tracker-backend-tiso.onrender.com/api'
+const API = axios.create({
+    baseURL: 'https://expense-tracker-backend-tiso.onrender.com/api',
+    timeout: 20000
 });
 
 //request interceptor
