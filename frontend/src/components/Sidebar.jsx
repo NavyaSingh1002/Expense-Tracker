@@ -19,7 +19,7 @@ const Sidebar = () => {
   }`;
 
   return (
-    <aside className="fixed top-0 left-0 w-64 h-screen flex flex-col bg-[oklch(17%_0.025_265)] text-white p-6 z-50">
+    <aside className="fixed top-0 left-0 w-16 sm:w-20 md:w-64 h-screen flex flex-col bg-[oklch(17%_0.025_265)] text-white p-2 sm:p-3 md:p-6 z-50">
 
         {/*Logo*/}
         <h1 className='text-2xl font-bold text-[oklch(72%_0.17_160)] mb-10'>Expense </h1>

@@ -62,7 +62,7 @@ const Dashboard = () => {
     }
 
     return (
-        <main className='flex-1 min-h-screen bg-[oklch(14%_0.025_265)] text-white p-8'>
+        <main className='flex-1 min-h-screen bg-[oklch(14%_0.025_265)] text-white p-8 sm:p-6 lg:p-8'>
 
             {/*Top Header*/}
             <Header />

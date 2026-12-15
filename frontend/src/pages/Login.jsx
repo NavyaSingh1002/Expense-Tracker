@@ -29,7 +29,7 @@ const Login = () => {
         }
         catch(error) {
             console.log(error);
-            console.log(error.response?.data?.message || 'Login failed.');
+            console.log(error.response?.data?.message || error.message || 'Login failed.');
         }
     };
 
