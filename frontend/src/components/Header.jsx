@@ -4,8 +4,8 @@ const Header = () => {
   return (
     <div className='flex items-center justify-between mb-10'>
         <div>
-            <h1 className='text-3xl font-bold'>Expenses</h1>
-            <p className='text-[oklch(70%_0.015_260)] mt-2'>Manage and track your expenses.</p>
+            <h1 className='text-3xl font-bold'>CashTrail</h1>
+            <p className='text-[oklch(70%_0.015_260)] mt-2'>Know where it goes.</p>
         </div>
 
         <div className='flex items-center gap-4'>
